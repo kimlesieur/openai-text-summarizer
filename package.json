@@ -1,0 +1,18 @@
+{
+  "name": "openai-text-summarizer",
+  "version": "1.0.0",
+  "description": "A Node.js script that uses the OpenAI API to summarize local text files",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["openai", "summarizer", "text", "ai"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.72.0",
+    "dotenv": "^16.4.5"
+  }
+}
+
